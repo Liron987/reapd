@@ -128,4 +128,4 @@ Planned areas of exploration:
 
 
 ## License
-MIT
+Licensed under the GNU General Public License v3.0.
